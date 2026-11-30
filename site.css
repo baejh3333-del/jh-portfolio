@@ -247,3 +247,6 @@ a { color: inherit } a:hover { color: inherit }
   .wv span, .ring, .ast, .bar i, .livebadge i, .moatabs button.on::before, .scatter .path path { animation: none }
   .anim .rv, .anim .lm > span, .anim .rvm::after { transition: none }
 }
+
+.prompt-preview { display: block; grid-column: 1 / -1; order: 3; width: min(100%, 870px); justify-self: center; border: 1px solid #181818 }
+.prompt-preview img { display: block; width: 100%; height: auto }
